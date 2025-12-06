@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sheet xmlns="http://www.lysator.liu.se/~alla/dia/dia-sheet-ns">
+  <name>Gradient</name>
+  <name xml:lang="de">Farbverlauf</name>
+  <description>Basic gradients, semitransparent</description>
+  <description xml:lang="de">Grundlegende Farbverläufe, halbtransparent</description>
+  <contents>
+    <object name="Gradient - Light-dark horizontal gradient box">
+      <description>Light-dark horizontal gradient box</description>
+      <description xml:lang="de">Kasten mit horizontalem Farbverlauf hell-dunkel</description>
+    </object>
+    <object name="Gradient - Dark-light horizontal gradient box">
+      <description>Dark-light horizontal gradient box</description>
+      <description xml:lang="de">Horizontaler Farbverlauf dunkel-hell</description>
+    </object>
+    <object name="Gradient - Light-dark vertical gradient box">
+      <description>Light-dark vertical gradient box</description>
+      <description xml:lang="de">Kasten mit vertikalem Farbverlauf hell-dunkel</description>
+    </object>
+    <object name="Gradient - Dark-light vertical gradient box">
+      <description>Dark-light vertical gradient box</description>
+      <description xml:lang="de">Kasten mit vertikalem Farbverlauf dunkel-hell</description>
+    </object>
+    <object name="Gradient - Light-dark horizontal gradient">
+      <description>Light-dark horizontal gradient</description>
+      <description xml:lang="de">Horizontaler Farbverlauf hell-dunkel</description>
+    </object>
+    <object name="Gradient - Dark-light horizontal gradient">
+      <description>Dark-light horizontal gradient</description>
+      <description xml:lang="de">Horizontaler Farbverlauf hell-dunkel</description>
+    </object>
+    <object name="Gradient - Light-dark vertical gradient">
+      <description>Light-dark vertical gradient</description>
+      <description xml:lang="de">Vertikaler Farbverlauf hell-dunkel</description>
+    </object>
+    <object name="Gradient - Dark-light vertical gradient">
+      <description>Dark-light vertical gradient</description>
+      <description xml:lang="de">Vertikaler Farbverlauf dunkel-hell</description>
+    </object>
+  </contents>
+</sheet>

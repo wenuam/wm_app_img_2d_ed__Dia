@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sheet xmlns="http://www.lysator.liu.se/~alla/dia/dia-sheet-ns">
+<name>Electric 2</name>
+<name xml:lang="de">Elektrisch 2</name>
+<name xml:lang="fr">Électrique 2</name>
+<description>Additional Electric Symbols</description>
+<description xml:lang="de">Zusätzliche elektrische Symbole</description>
+<description xml:lang="fr">Symboles additionnels électriques</description>
+<contents>
+	<object name="electric2 - ckt-breaker">
+		<description>CKT Breaker</description>
+		<description xml:lang="fr">Disjoncteur</description>
+	</object>
+	<object name="electric2 - generator">
+		<description>Generator</description>
+		<description xml:lang="de">Generator</description>
+		<description xml:lang="fr">Générateur électrique</description>
+	</object>
+		<object name="electric2 - isolator">
+		<description>Isolator</description>
+		<description xml:lang="de">Isolationsschalter</description>
+		<description xml:lang="fr">Interrupteur</description>
+	</object>
+	<object name="electric2 - transformer">
+		<description>Transformer</description>
+		<description xml:lang="de">Transformator</description>
+		<description xml:lang="fr">Transformateur électrique</description>
+	</object>
+</contents>
+</sheet>
